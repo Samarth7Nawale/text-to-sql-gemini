@@ -54,7 +54,7 @@ LLM-SQL-RAG/
 
 1. **Clone the repository**
    ```
-   git clone <your-repo-url>
+   git clone https://github.com/Samarth7Nawale/text-to-sql-gemini.git
    cd LLM-SQL-RAG
    ```
 
