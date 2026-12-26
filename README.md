@@ -55,7 +55,7 @@ LLM-SQL-RAG/
 1. **Clone the repository**
    ```
    git clone https://github.com/Samarth7Nawale/text-to-sql-gemini.git
-   cd LLM-SQL-RAG
+   cd text-to-sql-gemini
    ```
 
 2. **Create and activate a virtual environment**
